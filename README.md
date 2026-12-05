@@ -1,6 +1,6 @@
 # J.A.C.K. — Just a Curious Kernel
 
-This is a workspace for an experimental project I'm tinkering with. (Ive used AI to summarize results) (My main focus which im VERY confident about is defeating ARC-AGI 3, then moving on to the next bench to sit on!
+This is a workspace for an experimental project I'm tinkering with. (Ive used AI to summarize results) (My main focus which im VERY confident about is defeating ARC-AGI 3, then moving on to the next bench to sit on!)
 
 I don't have a formal background in computer science or AI. I just have an ADHD brain that likes pulling things apart to see how they work, and this repo is where I'm keeping track of what happens when I do that.
 
