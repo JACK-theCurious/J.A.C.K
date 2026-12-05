@@ -55,4 +55,7 @@ Feel free to poke around if you're curious. Just keep it in your pants!
 
 ### Current Status
 * **Active Build:** `J.A.C.K. Workstation 0.7.44.x` (Local Windows/Linux runtime with hybrid Qwen text/vision + SSD-offloaded 120B verification).
-* **Open Frontiers:** First-contact symbol discovery in unfamiliar open-world environments, continuous sensor noise filtering, and end-to-end unscripted dialogue throughput.
+* **Open Frontiers:** First-contact symbol discovery in unfamiliar open-world environments, continuous sensor noise filtering, and end-to-end unscripted dialogue throughput.---
+### Dev Log
+* **[December 2026 Progress Log](devlog/2026-12.md)** — Latest experimental runs, benchmark notes, and open targets.
+
