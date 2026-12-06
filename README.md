@@ -1,4 +1,4 @@
-# J.A.C.K. — Just a Curious Kernel
+# J.A.C.K
 
 This is a workspace for an experimental project I'm tinkering with. (Ive used AI to summarize results) (My main focus which im VERY confident about is defeating ARC-AGI 3, then moving on to the next bench to sit on!)
 
